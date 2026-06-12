@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://tools.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    tools:context=".Proveedores">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Proveedores"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#111827"/>
+
+        <Button
+            android:id="@+id/btn_seleccionar_proveedor"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:text="Seleccionar"
+            android:textColor="#374151"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:backgroundTint="#F3F4F6"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btn_nuevo_proveedor"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:text="+ Nuevo"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:backgroundTint="#10B981"/>
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/et_buscar_proveedor"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/transparent"
+        android:hint="Buscar proveedor..."
+        android:textColorHint="#9CA3AF"
+        android:textColor="#111827"
+        android:paddingHorizontal="16dp"
+        android:textSize="14sp"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="12dp"
+        android:backgroundTint="#F3F4F6"
+        android:inputType="text"
+        android:maxLines="1"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_proveedores"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        tools:listitem="@layout/item_proveedor"/>
+
+</LinearLayout>

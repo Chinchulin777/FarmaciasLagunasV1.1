@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_proveedor"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/cb_seleccionar_prov"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/layout_icono_bg"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:background="#DCFCE7">
+
+                <ImageView
+                    android:id="@+id/iv_icono_prov"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_myplaces"
+                    android:tint="#10B981"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="14dp">
+
+                <TextView
+                    android:id="@+id/tv_nombre_prov"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre Distribuidora"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#111827"/>
+
+                <TextView
+                    android:id="@+id/tv_tipo_prov"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tipo de Proveedor"
+                    android:textSize="13sp"
+                    android:textColor="#6B7280"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_estado_prov"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Activo"
+                android:textColor="#10B981"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:background="#ECFDF5"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_telefono_prov"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📞 +503 7123-4567"
+            android:textSize="14sp"
+            android:textColor="#374151"
+            android:layout_marginTop="14dp"/>
+
+        <TextView
+            android:id="@+id/tv_correo_prov"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✉ ventas@medicacentral.com"
+            android:textSize="14sp"
+            android:textColor="#374151"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tv_ubicacion_prov"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📍 San Salvador, El Salvador"
+            android:textSize="14sp"
+            android:textColor="#374151"
+            android:layout_marginTop="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="18dp">
+
+            <Button
+                android:id="@+id/btn_llamar_prov"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Llamar"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#10B981"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btn_ver_prov"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Ver Productos"
+                android:textAllCaps="false"
+                android:textColor="#111827"
+                android:backgroundTint="#F3F4F6"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
